@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "atelier-template": {
+      "command": "python",
+      "args": ["C:/absolute/path/to/mcp-server-template/server.py"],
+      "env": {
+        "DATABASE_URL": "postgresql://user:password@localhost:5432/dbname",
+        "MCP_URL_ALLOWLIST": "api.github.com,example.com",
+        "MCP_FILES_ROOT": "C:/absolute/path/to/a/safe/directory",
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}
